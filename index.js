@@ -1,2 +1,2 @@
-var example = 'Denis';
-console.log(example);
+const fullName = "one";
+console.log(`${fullName}`);
